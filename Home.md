@@ -1,8 +1,8 @@
 Variables  
 
-playerXpos, playerYpos, playerSize(Const) 
+playerXpos, playerYpos, playerSize(Const) (number)
 
-playerXspeed, playerYspeed 
+playerXspeed, playerYspeed (number)
 
  
 
@@ -24,11 +24,10 @@ Enemy variables
 
  
 
-enemyXpos,enemyYpos, 
+enemyXpos,enemyYpos, (number)
 
-enemySize,enemyXspeed 
-
-,enemyYspeed 
+enemySize,enemyXspeed (number)
+,enemyYspeed (number)
 
  
 
