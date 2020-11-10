@@ -97,3 +97,7 @@ colorRect
 colortext
 
 // makes text appear on screen as set color and x,y position
+
+Describe 2 relevant implications 
+
+Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
