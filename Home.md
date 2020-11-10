@@ -20,7 +20,7 @@ Object
 
 enemy 
 
-Enemy variables 
+Enemy
 
  
 
@@ -63,7 +63,7 @@ Then change playerXpos by playerXspeed
 
 makeEnemy 
 
-// get all enemy variables 
+// get all enemy variables (number)
 
 // create enemy object that holds variables 
 
@@ -92,3 +92,8 @@ moveEnemies
 colorRect 
 
 // draws rectangle gets x,y,w,h, color  
+
+
+colortext
+
+// makes text appear on screen as set color and x,y position
