@@ -20,10 +20,6 @@ Object
 
 enemy 
 
-Enemy
-
- 
-
 enemyXpos,enemyYpos, (number)
 
 enemySize,enemyXspeed (number)
@@ -100,4 +96,5 @@ colortext
 
 Describe 2 relevant implications 
 
-Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
+Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. 
+aesthetics = making everything look okay and not eyeball burning.  
